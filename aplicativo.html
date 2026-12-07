@@ -1,0 +1,1100 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102b20">
+
+    <meta name="description"
+          content="Conheça o ClimateEdu, uma plataforma de educação e ação climática.">
+
+    <title>ClimateEdu | Aplicativo</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body class="app-page">
+
+    <!-- ================= CABEÇALHO ================= -->
+
+    <header class="header" id="cabecalho">
+
+        <a class="brand" href="index.html">
+
+            <img src="img/Logotipo C com Folha Verde.png" alt="Logo ClimateEdu">
+
+            <span>ClimateEdu</span>
+
+        </a>
+
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <nav class="nav" id="menu">
+
+            <a href="index.html">Início</a>
+
+            <a href="sobre.html">Sobre nós</a>
+
+            <a href="aplicativo.html" aria-current="page">
+                Aplicativo
+            </a>
+
+            <a href="contato.html">Contato</a>
+
+            <button class="button participate"
+                    type="button"
+                    data-participar>
+
+                Quero participar ↗
+
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= APRESENTAÇÃO ================= -->
+
+        <section class="cl-app-intro">
+
+            <div class="wrap">
+
+                <p class="eyebrow">
+
+                    Conheça nosso aplicativo
+
+                </p>
+
+                <h1>
+
+                    O conhecimento é a semente.
+                    <em>A ação é a transformação.</em>
+
+                </h1>
+
+                <span class="accent-line"></span>
+
+                <p class="cl-app-description">
+
+                    Uma plataforma que conecta educação,
+                    tecnologia e experiências práticas para
+                    construir um futuro mais consciente
+                    e sustentável.
+
+                </p>
+
+                <div class="cl-app-status">
+
+                    <span></span>
+
+                    Aplicativo em desenvolvimento
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FUNCIONALIDADES ================= -->
+
+        <section class="cl-resources section">
+
+            <div class="wrap">
+
+                <p class="eyebrow">01 / Explore</p>
+
+                <div class="cl-section-heading">
+
+                    <h2>Descubra as possibilidades.</h2>
+
+                    <div class="cl-carousel-controls">
+
+                        <button type="button"
+                                id="cl-prev"
+                                aria-label="Voltar"
+                                aria-controls="cl-carousel">
+
+                            <i class="fa-solid fa-arrow-left"
+                               aria-hidden="true"></i>
+
+                        </button>
+
+                        <button type="button"
+                                id="cl-next"
+                                aria-label="Avançar"
+                                aria-controls="cl-carousel">
+
+                            <i class="fa-solid fa-arrow-right"
+                               aria-hidden="true"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <span class="accent-line"></span>
+
+                <p class="cl-section-description">
+
+                    Diferentes maneiras de aprender,
+                    participar e transformar o cotidiano.
+
+                </p>
+
+
+                <!-- CARROSSEL -->
+
+                <div class="cl-carousel"
+                     id="cl-carousel"
+                     tabindex="0"
+                     role="region"
+                     aria-label="Funcionalidades do aplicativo">
+
+
+                    <!-- MISSÕES -->
+
+                    <button class="cl-resource-card"
+                            type="button"
+                            data-resource="missoes">
+
+                        <span class="cl-resource-emoji">🌱</span>
+
+                        <h3>Missões sustentáveis</h3>
+
+                        <p>
+
+                            Transforme o aprendizado
+                            em pequenas atitudes.
+
+                        </p>
+
+                        <span class="cl-card-link">
+
+                            Conhecer mais
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"
+                               aria-hidden="true"></i>
+
+                        </span>
+
+                    </button>
+
+
+                    <!-- TRILHAS -->
+
+                    <button class="cl-resource-card"
+                            type="button"
+                            data-resource="trilhas">
+
+                        <span class="cl-resource-emoji">📚</span>
+
+                        <h3>Trilhas de aprendizagem</h3>
+
+                        <p>
+
+                            Explore novos conhecimentos
+                            de maneira interativa.
+
+                        </p>
+
+                        <span class="cl-card-link">
+
+                            Conhecer mais
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"
+                               aria-hidden="true"></i>
+
+                        </span>
+
+                    </button>
+
+
+                    <!-- GAMIFICAÇÃO -->
+
+                    <button class="cl-resource-card"
+                            type="button"
+                            data-resource="gamificacao">
+
+                        <span class="cl-resource-emoji">🏅</span>
+
+                        <h3>Gamificação</h3>
+
+                        <p>
+
+                            Aprenda, evolua e conquiste
+                            novos objetivos.
+
+                        </p>
+
+                        <span class="cl-card-link">
+
+                            Conhecer mais
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"
+                               aria-hidden="true"></i>
+
+                        </span>
+
+                    </button>
+
+
+                    <!-- COMUNIDADES -->
+
+                    <button class="cl-resource-card"
+                            type="button"
+                            data-resource="comunidades">
+
+                        <span class="cl-resource-emoji">🤝</span>
+
+                        <h3>Comunidades</h3>
+
+                        <p>
+
+                            Aprenda e participe
+                            de experiências coletivas.
+
+                        </p>
+
+                        <span class="cl-card-link">
+
+                            Conhecer mais
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"
+                               aria-hidden="true"></i>
+
+                        </span>
+
+                    </button>
+
+
+                    <!-- SEJA MEMBRO -->
+
+                    <button class="cl-resource-card"
+                            type="button"
+                            data-resource="membro">
+
+                        <span class="cl-resource-emoji">🌎</span>
+
+                        <h3>Seja membro</h3>
+
+                        <p>
+
+                            Uma experiência ampliada
+                            de participação ambiental.
+
+                        </p>
+
+                        <span class="cl-card-link">
+
+                            Conhecer mais
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"
+                               aria-hidden="true"></i>
+
+                        </span>
+
+                    </button>
+
+                </div>
+
+                <div class="cl-carousel-bottom">
+
+                    <span>Deslize para explorar ↔</span>
+
+                    <div class="cl-carousel-progress">
+
+                        <span id="cl-carousel-progress"></span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PERFIL INTERATIVO ================= -->
+
+        <section class="cl-profile-section section">
+
+            <div class="wrap cl-profile-layout">
+
+
+                <!-- TEXTO DO PERFIL -->
+
+                <div class="cl-profile-copy">
+
+                    <p class="eyebrow">02 / Sua jornada</p>
+
+                    <h2>
+
+                        Cada atitude conta.
+                        <em>Cada conquista também.</em>
+
+                    </h2>
+
+                    <span class="accent-line"></span>
+
+                    <p>
+
+                        No ClimateEdu, você poderá acompanhar
+                        sua evolução, registrar suas experiências
+                        e visualizar as conquistas que fazem
+                        parte da sua jornada ambiental.
+
+                    </p>
+
+                    <div class="cl-profile-benefits">
+
+                        <span>
+                            <i class="fa-solid fa-check"></i>
+                            Histórico de missões
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-check"></i>
+                            Medalhas e reconhecimentos
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-check"></i>
+                            Níveis e eco créditos
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-check"></i>
+                            Acompanhamento do progresso
+                        </span>
+
+                    </div>
+
+                    <p class="cl-profile-instruction">
+
+                        <i class="fa-solid fa-hand-pointer"></i>
+
+                        Experimente a demonstração ao lado.
+
+                    </p>
+
+                </div>
+
+
+                <!-- DEMONSTRAÇÃO DO PERFIL -->
+
+                <div class="cl-profile-demo">
+
+                    <div class="cl-demo-top">
+
+                        <div class="cl-demo-brand">
+
+                            <img src="img/Logotipo C com Folha Verde.png"
+                                 alt="">
+
+                            ClimateEdu
+
+                        </div>
+
+                        <span class="cl-demo-label">
+
+                            Demonstração
+
+                        </span>
+
+                    </div>
+
+
+                    <!-- IDENTIDADE -->
+
+                    <div class="cl-user">
+
+                        <div class="cl-avatar">
+
+                            <i class="fa-solid fa-user"
+                               aria-hidden="true"></i>
+
+                        </div>
+
+                        <div>
+
+                            <h3>Meu perfil</h3>
+
+                            <p>Guardião Ambiental</p>
+
+                        </div>
+
+                        <span class="cl-user-level">
+
+                            Nível 03
+
+                        </span>
+
+                    </div>
+
+
+                    <!-- ESTATÍSTICAS ILUSTRATIVAS -->
+
+                    <div class="cl-profile-stats">
+
+                        <div>
+
+                            <strong>12</strong>
+
+                            <span>Missões</span>
+
+                        </div>
+
+                        <div>
+
+                            <strong>850</strong>
+
+                            <span>Eco créditos</span>
+
+                        </div>
+
+                        <div>
+
+                            <strong>4</strong>
+
+                            <span>Medalhas</span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- BARRA DE PROGRESSO -->
+
+                    <div class="cl-level-progress">
+
+                        <div>
+
+                            <span>Próximo nível</span>
+
+                            <strong>85%</strong>
+
+                        </div>
+
+                        <div class="cl-level-track"
+                             role="progressbar"
+                             aria-label="Progresso ilustrativo"
+                             aria-valuemin="0"
+                             aria-valuemax="100"
+                             aria-valuenow="85">
+
+                            <span></span>
+
+                        </div>
+
+                        <small>Herói do Clima</small>
+
+                    </div>
+
+
+                    <!-- ABAS INTERATIVAS -->
+
+                    <div class="cl-profile-tabs"
+                         role="tablist"
+                         aria-label="Meu perfil">
+
+                        <button type="button"
+                                role="tab"
+                                id="cl-tab-conquistas"
+                                aria-controls="cl-panel-conquistas"
+                                aria-selected="true"
+                                data-profile-tab="conquistas"
+                                class="active">
+
+                            Conquistas
+
+                        </button>
+
+                        <button type="button"
+                                role="tab"
+                                id="cl-tab-atividades"
+                                aria-controls="cl-panel-atividades"
+                                aria-selected="false"
+                                tabindex="-1"
+                                data-profile-tab="atividades">
+
+                            Atividades
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- CONQUISTAS -->
+
+                    <div class="cl-tab-panel"
+                         id="cl-panel-conquistas"
+                         role="tabpanel"
+                         aria-labelledby="cl-tab-conquistas"
+                         data-profile-panel="conquistas">
+
+                        <div class="cl-medals">
+
+                            <button type="button"
+                                    data-medal="agua">
+
+                                <span>💧</span>
+
+                                Guardião da Água
+
+                            </button>
+
+                            <button type="button"
+                                    data-medal="plantio">
+
+                                <span>🌳</span>
+
+                                Plantador do Futuro
+
+                            </button>
+
+                            <button type="button"
+                                    data-medal="reciclagem">
+
+                                <span>♻️</span>
+
+                                Agente da Reciclagem
+
+                            </button>
+
+                            <button type="button"
+                                    data-medal="natureza">
+
+                                <span>🦋</span>
+
+                                Protetor da Natureza
+
+                            </button>
+
+                        </div>
+
+                        <p class="cl-medal-hint"
+                           id="cl-medal-hint"
+                           aria-live="polite">
+
+                            Toque em uma medalha para conhecê-la.
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- ATIVIDADES -->
+
+                    <div class="cl-tab-panel"
+                         id="cl-panel-atividades"
+                         role="tabpanel"
+                         aria-labelledby="cl-tab-atividades"
+                         data-profile-panel="atividades"
+                         hidden>
+
+                        <div class="cl-activity">
+
+                            <span class="cl-activity-emoji">🌳</span>
+
+                            <div>
+
+                                <strong>Plantio de uma árvore</strong>
+
+                                <small>Missão concluída</small>
+
+                            </div>
+
+                            <i class="fa-solid fa-circle-check"
+                               aria-hidden="true"></i>
+
+                        </div>
+
+                        <div class="cl-activity">
+
+                            <span class="cl-activity-emoji">💧</span>
+
+                            <div>
+
+                                <strong>Economia de água</strong>
+
+                                <small>Missão concluída</small>
+
+                            </div>
+
+                            <i class="fa-solid fa-circle-check"
+                               aria-hidden="true"></i>
+
+                        </div>
+
+                        <div class="cl-activity">
+
+                            <span class="cl-activity-emoji">♻️</span>
+
+                            <div>
+
+                                <strong>Separação de resíduos</strong>
+
+                                <small>Missão concluída</small>
+
+                            </div>
+
+                            <i class="fa-solid fa-circle-check"
+                               aria-hidden="true"></i>
+
+                        </div>
+
+                    </div>
+
+
+                    <p class="cl-demo-note">
+
+                        Perfil ilustrativo com dados fictícios.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FERRAMENTAS ================= -->
+
+        <section class="cl-tools section">
+
+            <div class="wrap">
+
+                <p class="eyebrow">03 / Tecnologia e inovação</p>
+
+                <h2>Tecnologia a favor do planeta.</h2>
+
+                <span class="accent-line"></span>
+
+                <p class="cl-section-description">
+
+                    Recursos que ajudam a compreender
+                    nossas escolhas e seus impactos ambientais.
+
+                </p>
+
+
+                <div class="cl-tools-grid">
+
+
+                    <!-- ECOBOT -->
+
+                    <button class="cl-tool"
+                            type="button"
+                            data-resource="ecobot">
+
+                        <span class="cl-tool-icon">
+
+                            <i class="fa-solid fa-robot"
+                               aria-hidden="true"></i>
+
+                        </span>
+
+                        <span class="cl-tool-text">
+
+                            <strong>EcoBot</strong>
+
+                            <span>
+
+                                Inteligência artificial
+                                a favor da aprendizagem.
+
+                            </span>
+
+                        </span>
+
+                        <i class="fa-solid fa-arrow-up-right-from-square
+                                  cl-tool-arrow"
+                           aria-hidden="true"></i>
+
+                    </button>
+
+
+                    <!-- CALCULADORA -->
+
+                    <button class="cl-tool"
+                            type="button"
+                            data-resource="calculadora">
+
+                        <span class="cl-tool-icon">
+
+                            <i class="fa-solid fa-calculator"
+                               aria-hidden="true"></i>
+
+                        </span>
+
+                        <span class="cl-tool-text">
+
+                            <strong>Calculadora de carbono</strong>
+
+                            <span>
+
+                                Compreenda a pegada de carbono
+                                dos seus hábitos.
+
+                            </span>
+
+                        </span>
+
+                        <i class="fa-solid fa-arrow-up-right-from-square
+                                  cl-tool-arrow"
+                           aria-hidden="true"></i>
+
+                    </button>
+
+
+                    <!-- CARTEIRA -->
+
+                    <button class="cl-tool"
+                            type="button"
+                            data-resource="carteira">
+
+                        <span class="cl-tool-icon">
+
+                            <i class="fa-solid fa-wallet"
+                               aria-hidden="true"></i>
+
+                        </span>
+
+                        <span class="cl-tool-text">
+
+                            <strong>Carteira de impacto</strong>
+
+                            <span>
+
+                                Visualize os registros
+                                das suas ações ambientais.
+
+                            </span>
+
+                        </span>
+
+                        <i class="fa-solid fa-arrow-up-right-from-square
+                                  cl-tool-arrow"
+                           aria-hidden="true"></i>
+
+                    </button>
+
+
+                    <!-- BOLHAS DE CARBONO -->
+
+                    <button class="cl-tool"
+                            type="button"
+                            data-resource="bolhas">
+
+                        <span class="cl-tool-icon">
+
+                            <i class="fa-solid fa-cloud"
+                               aria-hidden="true"></i>
+
+                        </span>
+
+                        <span class="cl-tool-text">
+
+                            <strong>Bolhas de carbono</strong>
+
+                            <span>
+
+                                Entenda as emissões
+                                de forma visual e interativa.
+
+                            </span>
+
+                        </span>
+
+                        <i class="fa-solid fa-arrow-up-right-from-square
+                                  cl-tool-arrow"
+                           aria-hidden="true"></i>
+
+                    </button>
+
+                </div>
+
+                <p class="cl-tools-note">
+
+                    As estimativas ambientais possuem finalidade
+                    educativa e não substituem medições oficiais.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONVITE FINAL ================= -->
+
+        <section class="cl-app-final section">
+
+            <div class="wrap cl-final-layout">
+
+                <div>
+
+                    <p class="eyebrow">O futuro começa hoje</p>
+
+                    <h2>
+
+                        Entender é importante.
+                        <em>Agir é essencial.</em>
+
+                    </h2>
+
+                    <p>
+
+                        Acompanhe o desenvolvimento do Climate
+                        e faça parte dessa transformação.
+
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <button class="button"
+                            type="button"
+                            data-participar>
+
+                        Quero participar ↗
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= RODAPÉ ================= -->
+
+    <footer class="footer">
+
+        <div class="wrap">
+
+            <div class="footer-inner">
+
+                <div>
+
+                    <a class="brand" href="index.html">
+
+                        <img src="img/Logotipo C com Folha Verde.png"
+                             alt="Logo ClimateEdu">
+
+                        ClimateEdu
+
+                    </a>
+
+                    <p>
+
+                        Educação • Tecnologia • Meio ambiente
+
+                    </p>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <!-- INSTAGRAM -->
+
+                    <a data-instagram
+                       href="#"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Instagram"
+                       title="Instagram">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.6">
+
+                            <rect x="3" y="3"
+                                  width="18" height="18"
+                                  rx="5"/>
+
+                            <circle cx="12" cy="12" r="4"/>
+
+                            <circle cx="17.5" cy="6.5"
+                                    r="1"
+                                    fill="currentColor"
+                                    stroke="none"/>
+
+                        </svg>
+
+                    </a>
+
+
+                    <!-- WHATSAPP -->
+
+                    <a data-whatsapp
+                       href="#"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="WhatsApp"
+                       title="WhatsApp">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="currentColor">
+
+                            <path d="M17.47 14.38c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.71.63.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/>
+
+                            <path d="M12.04 2a9.96 9.96 0 0 0-8.62 14.96L2 22l5.18-1.36A9.96 9.96 0 1 0 12.04 2zm0 18.24a8.24 8.24 0 0 1-4.2-1.15l-.3-.18-3.07.8.82-2.99-.2-.31a8.26 8.26 0 1 1 6.95 3.83z"/>
+
+                        </svg>
+
+                    </a>
+
+
+                    <!-- E-MAIL -->
+
+                    <a data-email
+                       href="#"
+                       aria-label="E-mail"
+                       title="E-mail">
+
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="1.6"
+                             stroke-linejoin="round">
+
+                            <rect x="3" y="5"
+                                  width="18" height="14"
+                                  rx="3"/>
+
+                            <path d="m3 7 9 6 9-6"/>
+
+                        </svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    &copy; <span id="current-year">2026</span>
+                    ClimateEdu. Todos os direitos reservados.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= POP-UP DAS FUNCIONALIDADES ================= -->
+
+    <dialog class="cl-resource-dialog"
+            id="cl-resource-dialog"
+            aria-labelledby="cl-modal-title"
+            aria-describedby="cl-modal-description">
+
+        <button type="button"
+                class="cl-modal-close"
+                id="cl-modal-close"
+                aria-label="Fechar">
+
+            <i class="fa-solid fa-xmark"
+               aria-hidden="true"></i>
+
+        </button>
+
+        <div class="cl-modal-emoji"
+             id="cl-modal-emoji"></div>
+
+        <p class="eyebrow">Explore o Climate</p>
+
+        <h2 id="cl-modal-title"></h2>
+
+        <p id="cl-modal-description"></p>
+
+        <ul id="cl-modal-list"></ul>
+
+        <p id="cl-modal-note"
+           class="cl-modal-note"
+           hidden></p>
+
+        <button type="button"
+                class="button"
+                id="cl-modal-back">
+
+            Entendi
+
+        </button>
+
+    </dialog>
+
+
+    <!-- ================= POP-UP QUERO PARTICIPAR ================= -->
+
+    <dialog id="participar-dialog"
+            aria-labelledby="dialog-title">
+
+        <button class="close-dialog"
+                type="button"
+                aria-label="Fechar">
+
+            ×
+
+        </button>
+
+        <p class="eyebrow">ClimateEdu</p>
+
+        <h2 id="dialog-title">Estamos crescendo. 🌱</h2>
+
+        <p>
+
+            O Climate ainda está em desenvolvimento.
+            Quer acompanhar o projeto ou participar dessa
+            transformação? Fale com a gente!
+
+        </p>
+
+        <a class="button" href="contato.html">
+
+            Ir para contato ↗
+
+        </a>
+
+    </dialog>
+
+</body>
+
+</html>

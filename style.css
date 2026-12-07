@@ -1,0 +1,3064 @@
+
+/* =========================================
+   CLIMATEEDU — CORES E FONTES
+   Altere as cores principais aqui
+========================================= */
+
+:root {
+    --forest: #102b20;
+    --deep: #0a2118;
+    --lime: #b8e967;
+    --paper: #f3f0e7;
+    --ink: #17241d;
+    --muted: #4e5b51;
+
+    --heading: Georgia, 'Times New Roman', serif;
+    --body: system-ui, -apple-system, BlinkMacSystemFont,
+            'Segoe UI', sans-serif;
+
+    --header-height: 76px;
+}
+
+
+/* ================= CONFIGURAÇÕES GERAIS ================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--body);
+    line-height: 1.65;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #80b742;
+    outline-offset: 5px;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading);
+    line-height: 1.12;
+}
+
+p + p {
+    margin-top: 1rem;
+}
+
+
+/* ================= CABEÇALHO DE VIDRO ================= */
+
+.header {
+    position: fixed;
+    z-index: 20;
+    top: 24px;
+    left: 3%;
+    right: 3%;
+
+    min-height: var(--header-height);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+    padding: 12px 26px;
+
+    border: 1px solid #ffffff30;
+    border-radius: 20px;
+
+    background: rgba(16, 35, 23, 0.65);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    color: var(--paper);
+
+    transition: background 0.25s;
+}
+
+.header.scrolled {
+    background: rgba(10, 33, 24, 0.95);
+}
+
+
+/* ================= LOGO ================= */
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    white-space: nowrap;
+    font-weight: 500;
+
+    font-size: clamp(1.15rem, 2vw, 1.7rem);
+
+    line-height: 1;
+}
+
+.brand img {
+    width: 42px;
+    height: 42px;
+
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+
+/* ================= MENU DO COMPUTADOR ================= */
+
+.nav {
+    display: flex;
+    align-items: center;
+
+    gap: clamp(16px, 2.5vw, 36px);
+}
+
+.nav > a {
+    position: relative;
+
+    white-space: nowrap;
+    font-size: 0.95rem;
+
+    padding: 12px 0;
+}
+
+
+/* Linha verde animada abaixo do menu */
+
+.nav > a::after {
+    content: '';
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    height: 3px;
+    width: 100%;
+
+    background: var(--lime);
+    border-radius: 3px;
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition: transform 0.35s;
+}
+
+.nav > a:hover::after,
+.nav > a:focus-visible::after,
+.nav > a[aria-current="page"]::after {
+    transform: scaleX(1);
+}
+
+.nav > a[aria-current="page"] {
+    font-weight: 650;
+}
+
+
+/* ================= BOTÕES ================= */
+
+.button {
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    border: 0;
+    border-radius: 99px;
+
+    background: var(--lime);
+    color: #102314;
+
+    font-weight: 650;
+
+    padding: 12px 23px;
+    line-height: 1.35;
+
+    transition: background 0.2s;
+}
+
+.button:hover {
+    background: #d4f6a6;
+}
+
+
+/* ================= MENU HAMBÚRGUER ================= */
+
+.menu-toggle {
+    display: none;
+
+    border: 0;
+    background: none;
+    color: inherit;
+
+    padding: 10px;
+
+    min-width: 44px;
+    min-height: 44px;
+}
+
+.menu-toggle span {
+    display: block;
+
+    width: 24px;
+    height: 2px;
+
+    background: currentColor;
+
+    border-radius: 2px;
+
+    margin: 5px auto;
+}
+
+
+/* =========================================
+   BANNER PRINCIPAL
+
+   ALTERE A IMAGEM DO RIACHO AQUI
+========================================= */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+
+    min-height: 100vh;
+    min-height: 100svh;
+
+    display: grid;
+    place-items: center;
+
+    text-align: center;
+
+    padding: 130px 6% 100px;
+
+    color: var(--paper);
+    background-color: var(--deep);
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(5, 20, 12, 0.28),
+            rgba(5, 20, 12, 0.23)
+        ),
+        url('img/Riacho\ Encantado\ na\ Floresta\ Verde.png');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* Frase principal */
+
+.hero h1 {
+    max-width: 1100px;
+
+    font-size: clamp(2.75rem, 5.7vw, 6rem);
+
+    font-weight: 400;
+    letter-spacing: -0.035em;
+
+    text-shadow: 0 2px 18px #0006;
+}
+
+.hero em,
+.solution em {
+    color: var(--lime);
+    font-weight: 400;
+}
+
+
+/* ================= SETA ANIMADA ================= */
+
+.down {
+    position: absolute;
+
+    bottom: 35px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: grid;
+    place-items: center;
+
+    width: 54px;
+    height: 54px;
+
+    animation: float 2.4s ease-in-out infinite;
+}
+
+@keyframes float {
+
+    0%, 100% {
+        transform: translate(-50%, 0);
+    }
+
+    50% {
+        transform: translate(-50%, 7px);
+    }
+
+}
+
+
+/* ================= SEÇÕES DO SITE ================= */
+
+.wrap {
+    max-width: 1200px;
+
+    margin: auto;
+    width: 88%;
+}
+
+.section {
+    padding: clamp(56px, 7vw, 105px) 0;
+}
+
+
+/* ================= PROBLEMÁTICA ================= */
+
+.problem {
+    position: relative;
+
+    margin-top: -22px;
+
+    border-radius: 24px 24px 0 0;
+
+    background: var(--paper);
+
+    z-index: 1;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+
+    letter-spacing: 0.16em;
+    font-size: 0.72rem;
+    font-weight: 650;
+
+    margin-bottom: 14px;
+
+    color: var(--muted);
+}
+
+.section-intro {
+    display: grid;
+
+    grid-template-columns: 1fr 1.15fr;
+
+    gap: 48px;
+    align-items: center;
+}
+
+.section-intro > p {
+    border-left: 1px solid #a9b4a8;
+
+    padding-left: 36px;
+
+    font-size: 1.12rem;
+}
+
+.section h2 {
+    font-size: clamp(2rem, 4vw, 3.7rem);
+
+    font-weight: 500;
+    letter-spacing: -0.035em;
+}
+
+.accent-line {
+    display: block;
+
+    width: 70px;
+    height: 3px;
+
+    background: #8abd43;
+
+    margin-top: 22px;
+}
+
+
+/* Os dois problemas do Climate */
+
+.problem-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: clamp(24px, 5vw, 75px);
+
+    margin-top: 50px;
+}
+
+.problem-item {
+    border-top: 1px solid #aab5a6;
+
+    padding: 24px 0 0;
+}
+
+.number {
+    font-size: 0.85rem;
+    font-weight: 650;
+
+    color: #48694b;
+}
+
+.problem-item h3 {
+    font-size: clamp(1.45rem, 2.5vw, 2.15rem);
+
+    margin: 12px 0;
+}
+
+.problem-item p {
+    color: var(--muted);
+
+    max-width: 55ch;
+}
+
+
+/* ================= NOSSA SOLUÇÃO ================= */
+
+.solution {
+    background: var(--forest);
+    color: var(--paper);
+}
+
+.solution-inner {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 55px;
+
+    align-items: center;
+}
+
+.solution .eyebrow {
+    color: #c1d3c5;
+}
+
+.solution .button {
+    margin-top: 22px;
+}
+
+
+/* ================= RODAPÉ ================= */
+
+.footer {
+    padding: 35px 0;
+
+    background: var(--deep);
+    color: var(--paper);
+}
+
+.footer-inner {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 22px;
+}
+
+.footer p {
+    font-size: 0.85rem;
+
+    color: #d2ddd2;
+
+    margin-top: 12px;
+}
+
+.footer-links {
+    display: flex;
+
+    gap: 22px;
+
+    font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* ================= AJUSTES DO RODAPÉ ================= */
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--paper);
+
+    transition: color 0.2s;
+}
+
+.footer-links a svg {
+    width: 22px;
+    height: 22px;
+}
+
+.footer-links a:hover {
+    color: var(--lime);
+}
+
+.footer-links a[hidden] {
+    display: none;
+}
+
+/* Direitos reservados */
+
+.footer-bottom {
+    border-top: 1px solid #ffffff20;
+    margin-top: 20px;
+    padding-top: 12px;
+}
+
+.footer-bottom p {
+    font-size: 0.75rem;
+    color: #a6b8aa;
+    margin: 0;
+    text-align: left;
+}
+
+/* Celular */
+
+@media (max-width: 600px) {
+
+    .footer-links {
+        gap: 18px;
+    }
+
+    .footer-bottom p {
+        font-size: 0.7rem;
+    }
+
+}
+
+
+
+/* ================= POP-UP QUERO PARTICIPAR ================= */
+
+dialog {
+    position: fixed;
+
+    width: min(90%, 450px);
+    max-width: 450px;
+
+    border: 1px solid #cbd5c8;
+    border-radius: 22px;
+
+    padding: 35px;
+
+    background: var(--paper);
+    color: var(--ink);
+
+    box-shadow: 0 15px 80px #0004;
+}
+
+dialog::backdrop {
+    background: #061910a0;
+
+    backdrop-filter: blur(5px);
+}
+
+dialog h2 {
+    font-size: 2rem;
+
+    margin-bottom: 15px;
+}
+
+dialog .button {
+    margin-top: 24px;
+}
+
+.close-dialog {
+    position: absolute;
+
+    top: 10px;
+    right: 14px;
+
+    border: 0;
+    background: transparent;
+
+    font-size: 1.8rem;
+
+    color: var(--ink);
+
+    width: 44px;
+    height: 44px;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE — TABLET E CELULAR
+========================================= */
+
+@media (max-width: 950px) {
+
+    .header {
+        top: 14px;
+        left: 4%;
+        right: 4%;
+
+        min-height: 64px;
+
+        padding: 10px 14px;
+
+        border-radius: 16px;
+    }
+
+    .brand img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+
+        position: absolute;
+
+        top: calc(100% + 9px);
+        left: 0;
+        right: 0;
+
+        padding: 16px 22px 22px;
+
+        border: 1px solid #ffffff26;
+        border-radius: 16px;
+
+        background: rgba(10, 33, 24, 0.98);
+
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 4px;
+    }
+
+    .nav.open {
+        display: flex;
+    }
+
+    .nav > a {
+        padding: 13px 0;
+
+        width: max-content;
+        max-width: 100%;
+
+        white-space: normal;
+    }
+
+    .nav .button {
+        margin-top: 12px;
+    }
+
+    .desktop-break {
+        display: none;
+    }
+
+    .hero {
+        background-position: 55% center;
+    }
+
+    .hero h1 {
+        max-width: 720px;
+    }
+
+    .section-intro,
+    .solution-inner {
+        grid-template-columns: 1fr;
+
+        gap: 24px;
+    }
+
+    .section-intro > p {
+        border: 0;
+        padding: 0;
+
+        font-size: 1rem;
+    }
+
+    .problem-grid {
+        margin-top: 32px;
+
+        gap: 26px;
+    }
+
+    .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+
+/* ================= TELAS MENORES ================= */
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 105px 8% 95px;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.3rem, 10.1vw, 3.8rem);
+
+        line-height: 1.15;
+    }
+
+    .down {
+        bottom: 30px;
+    }
+
+    .wrap {
+        width: 86%;
+    }
+
+    .problem-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .problem {
+        border-radius: 20px 20px 0 0;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .solution .button {
+        max-width: 100%;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* ================= ACESSIBILIDADE ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+
+
+/* =========================================
+   CLIMATEEDU — PÁGINA SOBRE NÓS
+========================================= */
+
+
+/* ================= CABEÇALHO ================= */
+
+.about-page .header {
+    background: rgba(16, 43, 32, 0.92);
+}
+
+.about-page .header.scrolled {
+    background: rgba(10, 33, 24, 0.96);
+}
+
+
+/* ================= QUEM SOMOS ================= */
+
+.about-intro {
+    padding-top: 155px;
+    padding-bottom: 65px;
+
+    background: var(--paper);
+}
+
+.about-heading {
+    max-width: 850px;
+}
+
+.about-heading h1 {
+    font-size: clamp(2.6rem, 5.5vw, 5rem);
+
+    font-weight: 400;
+    letter-spacing: -0.045em;
+
+    color: var(--forest);
+}
+
+.about-heading em {
+    color: #537c43;
+    font-weight: 400;
+}
+
+.about-subtitle {
+    max-width: 650px;
+
+    margin-top: 24px;
+
+    font-size: clamp(1rem, 1.5vw, 1.15rem);
+
+    color: var(--muted);
+}
+
+
+/* ================= FOTO DA EQUIPE ================= */
+
+/* ================= FOTO DA EQUIPE ================= */
+
+.team-photo {
+    max-width: 750px;
+    margin: 35px auto 0;
+}
+
+.team-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+    border-radius: 16px;
+}
+
+.team-photo figcaption {
+    margin-top: 12px;
+    font-size: 0.8rem;
+    color: var(--muted);
+    text-align: center;
+}
+/* ================= ORGANIZAÇÃO DAS SEÇÕES ================= */
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1.1fr;
+
+    align-items: start;
+
+    gap: clamp(30px, 6vw, 80px);
+}
+
+.about-text p {
+    color: var(--muted);
+}
+
+
+/* ================= NOSSA HISTÓRIA ================= */
+
+.about-history {
+    background: #e9ede5;
+
+    border-top: 1px solid #d6ddd0;
+}
+
+
+/* ================= NOSSO PROPÓSITO ================= */
+
+.about-purpose {
+    background: var(--forest);
+
+    color: var(--paper);
+}
+
+.about-purpose .about-grid {
+    align-items: center;
+}
+
+.about-purpose .eyebrow {
+    color: #bdcfc0;
+}
+
+.about-purpose h2 {
+    line-height: 1.2;
+}
+
+.about-purpose h2 em {
+    color: var(--lime);
+}
+
+.about-purpose p {
+    color: #e0e8e0;
+}
+
+.about-purpose .button {
+    margin-top: 25px;
+}
+
+
+/* ================= NOSSAS CONQUISTAS ================= */
+
+.about-achievements {
+    background: var(--paper);
+}
+
+.achievement-intro {
+    max-width: 650px;
+
+    margin-top: 22px;
+
+    color: var(--muted);
+}
+
+.achievement-card {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 35px;
+
+    align-items: center;
+
+    margin-top: 35px;
+
+    padding: 25px;
+
+    border: 1px solid #d3dbcf;
+    border-radius: 20px;
+
+    background: #faf9f3;
+}
+
+.achievement-image img {
+    width: 100%;
+    height: auto;
+
+    border-radius: 12px;
+
+    object-fit: contain;
+}
+
+.achievement-content {
+    padding: 20px 10px;
+}
+
+.achievement-year {
+    display: inline-block;
+
+    padding: 6px 14px;
+
+    background: #e5eddf;
+
+    border-radius: 30px;
+
+    font-size: 0.85rem;
+
+    color: var(--forest);
+}
+
+.achievement-content h3 {
+    font-size: clamp(2rem, 3.5vw, 3rem);
+
+    margin-top: 18px;
+
+    color: var(--forest);
+}
+
+.achievement-status {
+    margin-top: 8px;
+
+    color: #537c43;
+
+    font-weight: 650;
+}
+
+.achievement-content p:not(.achievement-status) {
+    margin-top: 18px;
+
+    color: var(--muted);
+}
+
+
+/* =========================================
+   RESPONSIVIDADE — TABLET E CELULAR
+========================================= */
+
+@media (max-width: 950px) {
+
+    .about-intro {
+        padding-top: 125px;
+        padding-bottom: 50px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .achievement-card {
+        gap: 22px;
+        padding: 20px;
+    }
+
+}
+
+
+/* ================= CELULARES ================= */
+
+@media (max-width: 600px) {
+
+    .about-intro {
+        padding-top: 115px;
+        padding-bottom: 40px;
+    }
+
+    .about-heading h1 {
+        font-size: clamp(2.2rem, 9vw, 3rem);
+
+        line-height: 1.15;
+    }
+
+    .about-heading h1 br {
+        display: none;
+    }
+
+    .about-subtitle {
+        font-size: 1rem;
+
+        margin-top: 20px;
+    }
+
+    .team-photo {
+        margin-top: 28px;
+    }
+
+    .team-photo img {
+        border-radius: 12px;
+    }
+
+    .about-text p,
+    .about-purpose p {
+        font-size: 0.98rem;
+    }
+
+    .achievement-card {
+        grid-template-columns: 1fr;
+
+        padding: 14px;
+        gap: 12px;
+
+        border-radius: 15px;
+    }
+
+    .achievement-content {
+        padding: 12px 6px;
+    }
+
+    .achievement-content h3 {
+        font-size: 2rem;
+    }
+
+    .achievement-intro {
+        font-size: 0.95rem;
+    }
+
+}
+
+
+/* =========================================
+   CLIMATEEDU — PÁGINA APLICATIVO
+========================================= */
+
+
+/* ================= CABEÇALHO ================= */
+
+.app-page .header {
+    background: rgba(16, 43, 32, 0.92);
+}
+
+.app-page .header.scrolled {
+    background: rgba(10, 33, 24, 0.96);
+}
+
+.app-page [hidden] {
+    display: none !important;
+}
+
+
+/* ================= APRESENTAÇÃO ================= */
+
+.cl-app-intro {
+    padding: 155px 0 65px;
+
+    background: var(--paper);
+}
+
+.cl-app-intro h1 {
+    max-width: 1100px;
+
+    font-size: clamp(2.5rem, 5.2vw, 5rem);
+    font-weight: 400;
+
+    line-height: 1.15;
+    letter-spacing: -0.045em;
+
+    color: var(--forest);
+}
+
+.cl-app-intro h1 em {
+    display: block;
+
+    color: #537c43;
+
+    font-weight: 400;
+}
+
+.cl-app-description {
+    max-width: 660px;
+
+    margin-top: 25px;
+
+    color: var(--muted);
+
+    font-size: 1.05rem;
+}
+
+.cl-app-status {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+    margin-top: 24px;
+
+    font-size: 0.78rem;
+
+    color: var(--muted);
+}
+
+.cl-app-status > span {
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: #80a950;
+}
+
+
+/* ================= TÍTULOS ================= */
+
+.cl-section-heading {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.cl-section-description {
+    max-width: 650px;
+
+    color: var(--muted);
+
+    margin: 20px 0 30px;
+}
+
+
+/* ================= CARROSSEL ================= */
+
+.cl-resources {
+    background: #e9ede5;
+}
+
+.cl-carousel {
+    display: flex;
+
+    align-items: stretch;
+
+    gap: 18px;
+
+    overflow-x: auto;
+
+    padding: 5px 0 12px;
+
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+
+    scrollbar-width: none;
+}
+
+.cl-carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.cl-resource-card {
+    flex: 0 0 calc((100% - 36px) / 3);
+
+    min-width: 0;
+    min-height: 235px;
+
+    padding: 27px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    text-align: left;
+
+    font: inherit;
+
+    background: #faf9f3;
+
+    border: 1px solid #d5ddcf;
+    border-radius: 17px;
+
+    scroll-snap-align: start;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s,
+        border-color 0.25s,
+        transform 0.25s;
+}
+
+.cl-resource-card:hover {
+    background: #fffdf6;
+
+    border-color: #93aa83;
+
+    transform: translateY(-3px);
+}
+
+.cl-resource-emoji {
+    display: block;
+
+    font-size: 2rem;
+
+    margin-bottom: 18px;
+}
+
+.cl-resource-card h3 {
+    font-family: var(--body);
+
+    font-size: 1.08rem;
+    font-weight: 650;
+
+    line-height: 1.4;
+
+    color: var(--forest);
+}
+
+.cl-resource-card p {
+    font-size: 0.9rem;
+
+    color: var(--muted);
+
+    line-height: 1.6;
+
+    margin: 12px 0 24px;
+}
+
+.cl-card-link {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    width: 100%;
+
+    margin-top: auto;
+    padding-top: 15px;
+
+    border-top: 1px solid #d5ddcf;
+
+    color: #426b35;
+
+    font-size: 0.82rem;
+    font-weight: 650;
+}
+
+.cl-card-link i {
+    font-size: 0.7rem;
+}
+
+
+/* ================= SETAS ================= */
+
+.cl-carousel-controls {
+    display: flex;
+
+    gap: 10px;
+
+    flex-shrink: 0;
+}
+
+.cl-carousel-controls button {
+    display: grid;
+    place-items: center;
+
+    width: 43px;
+    height: 43px;
+
+    background: transparent;
+
+    border: 1px solid #b5c2ae;
+    border-radius: 50%;
+
+    color: var(--forest);
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s,
+        opacity 0.25s;
+}
+
+.cl-carousel-controls button:hover:not(:disabled) {
+    background: var(--lime);
+}
+
+.cl-carousel-controls button:disabled {
+    opacity: 0.35;
+
+    cursor: default;
+}
+
+
+/* ================= PROGRESSO DO CARROSSEL ================= */
+
+.cl-carousel-bottom {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 18px;
+
+    margin-top: 12px;
+
+    font-size: 0.75rem;
+
+    color: var(--muted);
+}
+
+.cl-carousel-progress {
+    width: 100px;
+    height: 3px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background: #c9d5c3;
+}
+
+.cl-carousel-progress span {
+    display: block;
+
+    position: absolute;
+
+    height: 100%;
+    width: 50%;
+
+    left: 0;
+
+    background: #537c43;
+
+    border-radius: 10px;
+}
+
+
+/* ================= SEÇÃO DO PERFIL ================= */
+
+.cl-profile-section {
+    background: var(--paper);
+}
+
+.cl-profile-layout {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: clamp(35px, 6vw, 85px);
+}
+
+.cl-profile-copy h2 em {
+    display: block;
+
+    color: #537c43;
+
+    font-weight: 400;
+}
+
+.cl-profile-copy > p:not(.eyebrow) {
+    color: var(--muted);
+
+    margin-top: 22px;
+}
+
+.cl-profile-benefits {
+    display: grid;
+
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+.cl-profile-benefits span {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    font-size: 0.9rem;
+
+    color: var(--forest);
+}
+
+.cl-profile-benefits i {
+    color: #648653;
+
+    font-size: 0.8rem;
+}
+
+.cl-profile-copy .cl-profile-instruction {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 0.78rem;
+}
+
+
+/* ================= DEMONSTRAÇÃO DO PERFIL ================= */
+
+.cl-profile-demo {
+    width: 100%;
+    max-width: 490px;
+
+    margin: 0 auto;
+
+    padding: 25px;
+
+    background: var(--forest);
+
+    color: var(--paper);
+
+    border-radius: 23px;
+
+    box-shadow: 0 14px 35px #102b2015;
+}
+
+.cl-demo-top {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+
+    padding-bottom: 18px;
+
+    border-bottom: 1px solid #ffffff20;
+}
+
+.cl-demo-brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 0.9rem;
+
+    font-weight: 600;
+}
+
+.cl-demo-brand img {
+    width: 28px;
+    height: 28px;
+
+    object-fit: contain;
+}
+
+.cl-demo-label {
+    font-size: 0.65rem;
+
+    color: #b5c9bd;
+
+    border: 1px solid #ffffff25;
+    border-radius: 20px;
+
+    padding: 4px 10px;
+}
+
+
+/* ================= IDENTIDADE DO PERFIL ================= */
+
+.cl-user {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    margin: 22px 0;
+}
+
+.cl-avatar {
+    display: grid;
+    place-items: center;
+
+    width: 55px;
+    height: 55px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: var(--lime);
+
+    color: var(--forest);
+
+    font-size: 1.4rem;
+}
+
+.cl-user h3 {
+    font-family: var(--body);
+
+    font-weight: 650;
+    font-size: 1rem;
+
+    color: var(--paper);
+}
+
+.cl-user p {
+    font-size: 0.72rem;
+
+    color: var(--lime);
+
+    margin-top: 3px;
+}
+
+.cl-user-level {
+    margin-left: auto;
+
+    font-size: 0.65rem;
+
+    color: #c4d6c4;
+
+    white-space: nowrap;
+}
+
+
+/* ================= ESTATÍSTICAS ================= */
+
+.cl-profile-stats {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 9px;
+}
+
+.cl-profile-stats > div {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 3px;
+
+    background: #ffffff0d;
+
+    border: 1px solid #ffffff10;
+    border-radius: 12px;
+
+    padding: 15px 5px;
+}
+
+.cl-profile-stats strong {
+    color: var(--lime);
+
+    font-size: 1.55rem;
+    font-weight: 650;
+
+    line-height: 1.3;
+}
+
+.cl-profile-stats span {
+    font-size: 0.68rem;
+
+    color: #c4d6c4;
+}
+
+
+/* ================= PROGRESSO DO PERFIL ================= */
+
+.cl-level-progress {
+    margin: 22px 0;
+}
+
+.cl-level-progress > div:first-child {
+    display: flex;
+
+    justify-content: space-between;
+
+    font-size: 0.75rem;
+
+    margin-bottom: 9px;
+}
+
+.cl-level-progress strong {
+    color: var(--lime);
+}
+
+.cl-level-track {
+    width: 100%;
+    height: 6px;
+
+    background: #ffffff20;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.cl-level-track span {
+    display: block;
+
+    width: 85%;
+    height: 100%;
+
+    border-radius: 20px;
+
+    background: var(--lime);
+}
+
+.cl-level-progress small {
+    display: block;
+
+    font-size: 0.65rem;
+
+    color: #b5c9bd;
+
+    margin-top: 7px;
+}
+
+
+/* ================= ABAS DO PERFIL ================= */
+
+.cl-profile-tabs {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    border-bottom: 1px solid #ffffff20;
+
+    margin-bottom: 18px;
+}
+
+.cl-profile-tabs button {
+    position: relative;
+
+    background: transparent;
+
+    border: 0;
+
+    color: #b5c9bd;
+
+    padding: 12px 4px;
+
+    font: inherit;
+    font-size: 0.82rem;
+
+    cursor: pointer;
+}
+
+.cl-profile-tabs button.active {
+    color: var(--lime);
+
+    font-weight: 600;
+}
+
+.cl-profile-tabs button.active::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: -1px;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: var(--lime);
+
+    border-radius: 10px;
+}
+
+.cl-tab-panel {
+    min-height: 155px;
+}
+
+
+/* ================= MEDALHAS ================= */
+
+.cl-medals {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 8px;
+}
+
+.cl-medals button {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 8px;
+
+    padding: 12px 5px;
+
+    font: inherit;
+    font-size: 0.62rem;
+
+    line-height: 1.4;
+
+    color: var(--paper);
+
+    background: #ffffff0d;
+
+    border: 1px solid #ffffff10;
+    border-radius: 11px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s,
+        border-color 0.2s;
+}
+
+.cl-medals button span {
+    font-size: 1.6rem;
+}
+
+.cl-medals button:hover,
+.cl-medals button.selected {
+    border-color: var(--lime);
+
+    background: #ffffff18;
+}
+
+.cl-medal-hint {
+    font-size: 0.72rem;
+
+    color: #c4d6c4;
+
+    margin: 13px 0 0;
+
+    min-height: 35px;
+}
+
+
+/* ================= ATIVIDADES ================= */
+
+.cl-activity {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px 0;
+
+    border-bottom: 1px solid #ffffff12;
+}
+
+.cl-activity-emoji {
+    font-size: 1.25rem;
+}
+
+.cl-activity > div {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.cl-activity strong {
+    display: block;
+
+    font-size: 0.78rem;
+    font-weight: 550;
+
+    color: var(--paper);
+}
+
+.cl-activity small {
+    font-size: 0.65rem;
+
+    color: #b5c9bd;
+}
+
+.cl-activity i {
+    color: var(--lime);
+
+    font-size: 0.9rem;
+}
+
+.cl-demo-note {
+    color: #a6b8aa;
+
+    text-align: center;
+
+    font-size: 0.65rem;
+
+    padding-top: 16px;
+}
+
+
+/* ================= FERRAMENTAS ================= */
+
+.cl-tools {
+    background: #e9ede5;
+}
+
+.cl-tools-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 0 40px;
+}
+
+.cl-tool {
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    width: 100%;
+
+    padding: 23px 0;
+
+    text-align: left;
+
+    font: inherit;
+
+    color: var(--forest);
+
+    background: transparent;
+
+    border: 0;
+    border-top: 1px solid #becabb;
+
+    cursor: pointer;
+}
+
+.cl-tool-icon {
+    display: grid;
+
+    place-items: center;
+
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    background: #dbe5d5;
+
+    border-radius: 12px;
+
+    font-size: 1.2rem;
+
+    color: var(--forest);
+
+    transition: background 0.25s;
+}
+
+.cl-tool:hover .cl-tool-icon {
+    background: var(--lime);
+}
+
+.cl-tool-text {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 5px;
+
+    flex: 1;
+}
+
+.cl-tool-text strong {
+    font-size: 0.98rem;
+
+    font-weight: 650;
+}
+
+.cl-tool-text > span {
+    color: var(--muted);
+
+    font-size: 0.85rem;
+}
+
+.cl-tool-arrow {
+    font-size: 0.75rem;
+
+    color: #537c43;
+
+    transition: transform 0.25s;
+}
+
+.cl-tool:hover .cl-tool-arrow {
+    transform: translate(2px, -2px);
+}
+
+.cl-tools-note {
+    color: var(--muted);
+
+    margin-top: 20px;
+
+    font-size: 0.75rem;
+}
+
+
+/* ================= POP-UP ================= */
+
+.app-page .cl-resource-dialog {
+    position: fixed;
+
+    inset: 0;
+
+    width: min(490px, 90vw);
+
+    max-height: 85vh;
+    max-height: 85dvh;
+
+    margin: auto;
+
+    padding: 32px;
+
+    overflow-y: auto;
+
+    background: var(--paper);
+
+    border: 1px solid #d5ddcf;
+    border-radius: 21px;
+
+    color: var(--forest);
+
+    box-shadow: 0 20px 70px #00000025;
+}
+
+.cl-resource-dialog[open] {
+    animation: cl-modal-enter 0.25s ease both;
+}
+
+.cl-resource-dialog::backdrop {
+    background: rgba(7, 25, 17, 0.65);
+
+    backdrop-filter: blur(6px);
+}
+
+body.cl-dialog-open {
+    overflow: hidden;
+}
+
+.cl-modal-close {
+    display: grid;
+
+    place-items: center;
+
+    position: absolute;
+
+    right: 15px;
+    top: 15px;
+
+    width: 35px;
+    height: 35px;
+
+    border: 0;
+    border-radius: 50%;
+
+    color: var(--forest);
+
+    background: #e2e8db;
+
+    cursor: pointer;
+}
+
+.cl-modal-close:hover {
+    background: var(--lime);
+}
+
+.cl-modal-emoji {
+    display: grid;
+
+    place-items: center;
+
+    width: 63px;
+    height: 63px;
+
+    border-radius: 16px;
+
+    background: #e2e8db;
+
+    margin-bottom: 20px;
+
+    font-size: 2rem;
+}
+
+.cl-resource-dialog h2 {
+    font-size: clamp(1.8rem, 5vw, 2.35rem);
+
+    font-weight: 400;
+
+    line-height: 1.2;
+
+    margin: 10px 0 15px;
+}
+
+#cl-modal-description {
+    color: var(--muted);
+
+    font-size: 0.95rem;
+
+    line-height: 1.65;
+}
+
+#cl-modal-list {
+    display: grid;
+
+    gap: 10px;
+
+    padding: 18px 0;
+
+    margin: 10px 0;
+
+    list-style: none;
+}
+
+#cl-modal-list li {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    font-size: 0.88rem;
+
+    color: var(--forest);
+}
+
+#cl-modal-list li::before {
+    content: "✓";
+
+    color: #648653;
+
+    font-weight: 700;
+}
+
+.cl-modal-note {
+    font-size: 0.75rem;
+
+    color: var(--muted);
+
+    border-top: 1px solid #d5ddcf;
+
+    padding-top: 12px;
+
+    margin-bottom: 18px;
+}
+
+.cl-resource-dialog .button {
+    width: 100%;
+
+    justify-content: center;
+
+    margin-top: 8px;
+}
+
+@keyframes cl-modal-enter {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(12px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+/* ================= CONVITE FINAL ================= */
+
+.cl-app-final {
+    background: var(--forest);
+
+    color: var(--paper);
+}
+
+.cl-final-layout {
+    display: grid;
+
+    grid-template-columns: 1fr auto;
+
+    align-items: center;
+
+    gap: 35px;
+}
+
+.cl-app-final .eyebrow {
+    color: #b5c9bd;
+}
+
+.cl-app-final h2 {
+    color: var(--paper);
+}
+
+.cl-app-final h2 em {
+    display: block;
+
+    font-weight: 400;
+
+    color: var(--lime);
+}
+
+.cl-app-final p:not(.eyebrow) {
+    max-width: 540px;
+
+    margin-top: 20px;
+
+    color: #d2ddd2;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE — TABLET
+========================================= */
+
+@media (max-width: 950px) {
+
+    .cl-app-intro {
+        padding: 130px 0 50px;
+    }
+
+    .cl-resource-card {
+        flex-basis: calc((100% - 18px) / 2);
+    }
+
+    .cl-profile-layout {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+    }
+
+    .cl-profile-copy {
+        max-width: 650px;
+    }
+
+    .cl-profile-demo {
+        max-width: 460px;
+    }
+
+    .cl-tools-grid {
+        gap: 0 25px;
+    }
+
+    .cl-final-layout {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVIDADE — CELULAR
+========================================= */
+
+@media (max-width: 600px) {
+
+    .cl-app-intro {
+        padding: 115px 0 45px;
+    }
+
+    .cl-app-intro h1 {
+        font-size: clamp(2.15rem, 8.6vw, 3rem);
+
+        line-height: 1.17;
+    }
+
+    .cl-app-description {
+        font-size: 0.95rem;
+
+        margin-top: 20px;
+    }
+
+    .cl-app-status {
+        margin-top: 20px;
+
+        font-size: 0.73rem;
+    }
+
+    .cl-section-heading {
+        align-items: flex-end;
+
+        gap: 10px;
+    }
+
+    .cl-section-heading h2 {
+        min-width: 0;
+    }
+
+    .cl-carousel-controls {
+        gap: 6px;
+    }
+
+    .cl-carousel-controls button {
+        width: 36px;
+        height: 36px;
+    }
+
+    .cl-carousel {
+        gap: 12px;
+    }
+
+    .cl-resource-card {
+        flex-basis: 82%;
+
+        min-height: 225px;
+
+        padding: 22px;
+
+        border-radius: 14px;
+    }
+
+    .cl-resource-emoji {
+        font-size: 1.7rem;
+    }
+
+    .cl-resource-card h3 {
+        font-size: 1rem;
+    }
+
+    .cl-resource-card p {
+        font-size: 0.85rem;
+    }
+
+    .cl-section-description {
+        font-size: 0.93rem;
+    }
+
+    .cl-profile-copy > p:not(.eyebrow) {
+        font-size: 0.95rem;
+    }
+
+    .cl-profile-benefits {
+        gap: 10px;
+    }
+
+    .cl-profile-benefits span {
+        font-size: 0.85rem;
+    }
+
+    .cl-profile-demo {
+        padding: 18px;
+
+        border-radius: 18px;
+    }
+
+    .cl-avatar {
+        width: 46px;
+        height: 46px;
+
+        font-size: 1.2rem;
+    }
+
+    .cl-medals {
+        gap: 6px;
+    }
+
+    .cl-medals button {
+        padding: 10px 3px;
+
+        font-size: 0.58rem;
+    }
+
+    .cl-medals button span {
+        font-size: 1.4rem;
+    }
+
+    .cl-tools-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cl-tool {
+        padding: 19px 0;
+
+        gap: 13px;
+    }
+
+    .cl-tool-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .cl-tool-text strong {
+        font-size: 0.93rem;
+    }
+
+    .cl-tool-text > span {
+        font-size: 0.82rem;
+    }
+
+    .app-page .cl-resource-dialog {
+        padding: 25px;
+
+        border-radius: 18px;
+    }
+
+    .cl-app-final p:not(.eyebrow) {
+        font-size: 0.95rem;
+    }
+
+}
+
+
+/* ================= TELAS PEQUENAS ================= */
+
+@media (max-width: 360px) {
+
+    .cl-profile-demo {
+        padding: 15px;
+    }
+
+    .cl-medals {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cl-user-level {
+        display: none;
+    }
+
+}
+
+
+/* ================= ACESSIBILIDADE ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cl-carousel {
+        scroll-behavior: auto;
+    }
+
+    .cl-resource-card,
+    .cl-tool,
+    .cl-tool-icon,
+    .cl-tool-arrow {
+        transition: none;
+    }
+
+    .cl-resource-dialog[open] {
+        animation: none;
+    }
+
+}
+
+
+/* =========================================
+   CLIMATEEDU — PÁGINA CONTATO
+========================================= */
+
+/* ================= CABEÇALHO ================= */
+
+.contact-page .header {
+    background: rgba(16, 43, 32, 0.92);
+}
+
+.contact-page .header.scrolled {
+    background: rgba(10, 33, 24, 0.96);
+}
+
+.contact-page [hidden] {
+    display: none !important;
+}
+
+/* ================= APRESENTAÇÃO ================= */
+
+.cl-contact-intro {
+    padding: 155px 0 65px;
+
+    background: var(--paper);
+}
+
+.cl-contact-intro h1 {
+    max-width: 1100px;
+
+    font-size: clamp(2.5rem, 5.2vw, 5rem);
+
+    font-weight: 400;
+
+    line-height: 1.15;
+
+    letter-spacing: -0.045em;
+
+    color: var(--forest);
+}
+
+.cl-contact-intro h1 em {
+    display: block;
+
+    color: #537c43;
+
+    font-weight: 400;
+}
+
+.cl-contact-intro .wrap > p:not(.eyebrow) {
+    max-width: 650px;
+
+    margin-top: 25px;
+
+    font-size: 1.05rem;
+
+    color: var(--muted);
+}
+
+/* ================= SEÇÃO DE CONTATO ================= */
+
+.cl-contact-section {
+    background: #e9ede5;
+
+    border-top: 1px solid #d5ddcf;
+}
+
+.cl-contact-layout {
+    display: grid;
+
+    grid-template-columns: 0.85fr 1.15fr;
+
+    align-items: start;
+
+    gap: clamp(35px, 6vw, 85px);
+}
+
+.cl-contact-info h2 {
+    color: var(--forest);
+}
+
+.cl-contact-description {
+    max-width: 440px;
+
+    margin-top: 22px;
+
+    color: var(--muted);
+}
+
+/* ================= REDES SOCIAIS ================= */
+
+.cl-contact-channels {
+    display: grid;
+
+    margin-top: 32px;
+}
+
+.cl-contact-channel {
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 20px 0;
+
+    border-top: 1px solid #becabb;
+
+    color: var(--forest);
+}
+
+.cl-contact-channel:last-child {
+    border-bottom: 1px solid #becabb;
+}
+
+.cl-channel-icon {
+    display: grid;
+
+    place-items: center;
+
+    width: 47px;
+    height: 47px;
+
+    flex-shrink: 0;
+
+    background: #dbe5d5;
+
+    border-radius: 12px;
+
+    color: var(--forest);
+
+    font-size: 1.3rem;
+
+    transition: background 0.25s;
+}
+
+.cl-contact-channel:hover .cl-channel-icon {
+    background: var(--lime);
+}
+
+.cl-channel-text {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+
+    flex: 1;
+}
+
+.cl-channel-text strong {
+    font-size: 0.98rem;
+
+    font-weight: 650;
+}
+
+.cl-channel-text > span {
+    font-size: 0.85rem;
+
+    color: var(--muted);
+}
+
+.cl-channel-arrow {
+    font-size: 0.75rem;
+
+    color: #537c43;
+
+    transition: transform 0.25s;
+}
+
+.cl-contact-channel:hover .cl-channel-arrow {
+    transform: translate(2px, -2px);
+}
+
+/* ================= FRASE COMPLEMENTAR ================= */
+
+.cl-contact-quote {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 35px;
+
+    color: #537c43;
+}
+
+.cl-contact-quote i {
+    font-size: 1.3rem;
+}
+
+.cl-contact-quote p {
+    font-family: var(--heading);
+
+    font-style: italic;
+
+    font-size: 1.1rem;
+}
+
+/* ================= CAIXA DO FORMULÁRIO ================= */
+
+.cl-contact-form-box {
+    padding: clamp(24px, 3vw, 38px);
+
+    background: #faf9f3;
+
+    border: 1px solid #d5ddcf;
+
+    border-radius: 20px;
+}
+
+.cl-contact-form-box h2 {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+
+    color: var(--forest);
+
+    font-weight: 400;
+}
+
+.cl-form-description {
+    margin-top: 15px;
+
+    color: var(--muted);
+
+    font-size: 0.9rem;
+}
+
+/* ================= CAMPOS DO FORMULÁRIO ================= */
+
+.contact-page .form-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 20px 15px;
+
+    margin-top: 28px;
+}
+
+.contact-page .form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    min-width: 0;
+}
+
+.contact-page .form-group.full {
+    grid-column: 1 / -1;
+}
+
+.contact-page .form-group label {
+    font-size: 0.85rem;
+
+    font-weight: 600;
+
+    color: var(--forest);
+}
+
+.contact-page .form-group input,
+.contact-page .form-group select,
+.contact-page .form-group textarea {
+    width: 100%;
+
+    min-width: 0;
+
+    padding: 13px 14px;
+
+    background: var(--paper);
+
+    border: 1px solid #cbd5c5;
+
+    border-radius: 9px;
+
+    font-family: var(--body);
+
+    font-size: 0.88rem;
+
+    color: var(--forest);
+
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s;
+}
+
+.contact-page .form-group input::placeholder,
+.contact-page .form-group textarea::placeholder {
+    color: #707b70;
+
+    opacity: 1;
+}
+
+.contact-page .form-group select {
+    cursor: pointer;
+
+    min-height: 48px;
+}
+
+.contact-page .form-group textarea {
+    min-height: 135px;
+
+    resize: vertical;
+}
+
+.contact-page .form-group input:focus,
+.contact-page .form-group select:focus,
+.contact-page .form-group textarea:focus {
+    outline: none;
+
+    border-color: #80a950;
+
+    box-shadow: 0 0 0 3px #80a95020;
+}
+
+/* ================= CONTADOR DE CARACTERES ================= */
+
+.cl-character-count {
+    text-align: right;
+
+    font-size: 0.7rem;
+
+    color: var(--muted);
+}
+
+/* ================= BOTÃO ENVIAR ================= */
+
+.contact-page .submit-button {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+
+    margin-top: 22px;
+
+    border: 0;
+
+    cursor: pointer;
+}
+
+.contact-page .submit-button:disabled {
+    opacity: 0.65;
+
+    cursor: wait;
+
+    transform: none;
+}
+
+/* ================= AVISOS DO FORMULÁRIO ================= */
+
+.contact-page .form-notice {
+    margin-top: 15px;
+
+    font-size: 0.75rem;
+
+    color: var(--muted);
+
+    line-height: 1.6;
+}
+
+.contact-page .form-notice[data-state="error"] {
+    color: #9b2c2c;
+
+    padding: 12px;
+
+    border: 1px solid #e4c3c3;
+
+    border-radius: 8px;
+
+    background: #faece9;
+}
+
+.contact-page .form-notice[data-state="loading"] {
+    color: #537c43;
+}
+
+/* ================= CAMPO ANTI-SPAM ================= */
+
+.cl-honeypot {
+    position: absolute !important;
+
+    left: -9999px !important;
+
+    width: 1px !important;
+
+    height: 1px !important;
+
+    overflow: hidden !important;
+
+    opacity: 0 !important;
+}
+
+/* ================= MENSAGEM DE SUCESSO ================= */
+
+.cl-form-success {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 370px;
+
+    padding: 25px 10px;
+
+    text-align: center;
+
+    animation: cl-success-enter 0.4s ease both;
+}
+
+.cl-success-icon {
+    display: grid;
+
+    place-items: center;
+
+    width: 75px;
+    height: 75px;
+
+    margin-bottom: 25px;
+
+    background: #dce9d1;
+
+    border-radius: 50%;
+
+    color: #426b35;
+
+    font-size: 2rem;
+}
+
+.cl-form-success h2 {
+    color: var(--forest);
+
+    font-size: clamp(2rem, 4vw, 2.6rem);
+}
+
+.cl-form-success p {
+    max-width: 340px;
+
+    margin: 18px auto 28px;
+
+    color: var(--muted);
+
+    font-size: 0.95rem;
+}
+
+.cl-send-again {
+    background: transparent;
+
+    border: 1px solid #537c43;
+
+    border-radius: 30px;
+
+    padding: 13px 24px;
+
+    color: var(--forest);
+
+    font: inherit;
+
+    font-size: 0.85rem;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s,
+        color 0.25s;
+}
+
+.cl-send-again:hover {
+    background: var(--forest);
+
+    color: var(--paper);
+}
+
+@keyframes cl-success-enter {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+/* =========================================
+   RESPONSIVIDADE — TABLET
+========================================= */
+
+@media (max-width: 950px) {
+
+    .cl-contact-intro {
+        padding: 130px 0 50px;
+    }
+
+    .cl-contact-layout {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+
+    .cl-contact-info {
+        max-width: 650px;
+    }
+
+    .cl-contact-form-box {
+        width: 100%;
+    }
+
+}
+
+/* =========================================
+   RESPONSIVIDADE — CELULAR
+========================================= */
+
+@media (max-width: 600px) {
+
+    .cl-contact-intro {
+        padding: 115px 0 45px;
+    }
+
+    .cl-contact-intro h1 {
+        font-size: clamp(2.2rem, 8.6vw, 3rem);
+
+        line-height: 1.17;
+    }
+
+    .cl-contact-intro .wrap > p:not(.eyebrow) {
+        font-size: 0.95rem;
+
+        margin-top: 20px;
+    }
+
+    .cl-contact-description {
+        font-size: 0.95rem;
+    }
+
+    .cl-contact-channels {
+        margin-top: 24px;
+    }
+
+    .cl-contact-channel {
+        padding: 17px 0;
+
+        gap: 13px;
+    }
+
+    .cl-channel-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .cl-channel-text strong {
+        font-size: 0.93rem;
+    }
+
+    .cl-channel-text > span {
+        font-size: 0.8rem;
+    }
+
+    .cl-contact-quote {
+        margin-top: 25px;
+    }
+
+    .cl-contact-quote p {
+        font-size: 1rem;
+    }
+
+    .cl-contact-form-box {
+        padding: 22px;
+
+        border-radius: 16px;
+    }
+
+    .contact-page .form-grid {
+        grid-template-columns: 1fr;
+
+        gap: 17px;
+    }
+
+    .contact-page .form-group input,
+    .contact-page .form-group select,
+    .contact-page .form-group textarea {
+        font-size: 16px;
+
+        padding: 12px;
+    }
+
+    .contact-page .form-group textarea {
+        min-height: 120px;
+    }
+
+    .cl-form-success {
+        min-height: 320px;
+    }
+
+}
+
+/* ================= ACESSIBILIDADE ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cl-form-success {
+        animation: none;
+    }
+
+    .cl-channel-icon,
+    .cl-channel-arrow,
+    .cl-send-again {
+        transition: none;
+    }
+
+}
